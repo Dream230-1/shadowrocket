@@ -1,4 +1,4 @@
-# Source: GMOogway/shadowrocket-rules@6d4a7e5ba3a55ed70eee8d5011d84e05c0b43858
+# Source: GMOogway/shadowrocket-rules@c6a3713352e48ee1e9c3a90633e6108db41945c3
 # Input: delta:proxy-ipcidr
 # Excludes: Repcz/Tool@1eee234ce60aabd7dd4008939777c5b08c7fd9a5
 # Rules: 3
