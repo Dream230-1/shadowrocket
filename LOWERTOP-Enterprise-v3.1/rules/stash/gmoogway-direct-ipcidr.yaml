@@ -1,4 +1,4 @@
-# Source: GMOogway/shadowrocket-rules@fa14bf1c363dd4a99b0b7a12b150bbcdd68d39cc
+# Source: GMOogway/shadowrocket-rules@5fc20d53552b241ed6cd438e178774c10ea3e008
 # Input: direct.module
 # Rules: 0
 payload: []
