@@ -1,4 +1,4 @@
-# Source: GMOogway/shadowrocket-rules@610730f44076d422c78f545487e97055a97edc97
+# Source: GMOogway/shadowrocket-rules@c2d5ea98363b91664a7e46cf661ab0f4f911eb69
 # Input: reject.module
 # Rules: 0
 payload: []
