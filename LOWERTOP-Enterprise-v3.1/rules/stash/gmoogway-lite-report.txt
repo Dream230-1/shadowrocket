@@ -1,10 +1,10 @@
-source_sha=fafd9ae2b85186435de976ee6e00eb5584208da2
-base_sha=34e5fa49c7db7b05fc61c2eb6245296fcc6ea35b
+source_sha=241f0aef8a01e08fe6ad3d7a39f52a4f8cde595c
+base_sha=7258dda58b67945a283178a449fe722332dd75e7
 base_files=22
-full_total=348857
-lite_reject_domain=142753
-lite_direct_domain=106904
+full_total=349179
+lite_reject_domain=143104
+lite_direct_domain=106866
 lite_proxy_domain=9744
 lite_proxy_ipcidr=3
-lite_total=259404
-removed=89453
+lite_total=259717
+removed=89462
