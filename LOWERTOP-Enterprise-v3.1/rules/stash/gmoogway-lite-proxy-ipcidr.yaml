@@ -1,6 +1,6 @@
-# Source: GMOogway/shadowrocket-rules@2ef08fc0e9789ac8cb17b3f6a874f806a498479b
+# Source: GMOogway/shadowrocket-rules@f803cafb0fbcb6dfeb7581902a641ba42e5564c5
 # Input: delta:proxy-ipcidr
-# Excludes: Repcz/Tool@b361f21840fb08001bdce74cfd195c32478e455c
+# Excludes: Repcz/Tool@ef79f17bc456644372d5c0ebd239837c6df962e2
 # Rules: 3
 payload:
   - "34.224.0.0/12"
