@@ -1,7 +1,7 @@
-# Source: GMOogway/shadowrocket-rules@c371558040031bfdc14c74cc2c3ae72fdf1b7cb6
+# Source: GMOogway/shadowrocket-rules@8c3118725475b851f0e2d3fb5f2a1256f7468ff7
 # Input: delta:direct-domain
-# Excludes: Repcz/Tool@9a6c692f5e139a414959365d080f4c6365761a9f
-# Rules: 106891
+# Excludes: Repcz/Tool@6dca297d26d0f73762e74feeaedbaed1a08abf80
+# Rules: 106892
 payload:
   - "+.cn"
   - "+.yun"
@@ -76929,6 +76929,7 @@ payload:
   - "+.fjxfgroup.com"
   - "+.fkcaijing.com"
   - "+.fkhongdan.com"
+  - "+.flashduty.com"
   - "+.flashgene.com"
   - "+.flashwing.net"
   - "+.flawcache.com"
@@ -106891,6 +106892,6 @@ payload:
   - "+.neofussvr.sslcs.cdngc.net"
   - "+.mcc460.pub.3gppnetwork.org"
   - "+.cloud-neofussvr.sslcs.cdngc.net"
-  - "api.blipsandchitz.me"
   - "end-api.shallow.ink"
+  - "api.blipsandchitz.me"
   - "end.shallow.ink"
