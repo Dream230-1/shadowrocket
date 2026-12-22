@@ -1,7 +1,7 @@
-# Source: GMOogway/shadowrocket-rules@97d250f3d6e961bd27acf5990ae118bb473ab769
+# Source: GMOogway/shadowrocket-rules@234bba81a1a572870be1ae05642f2a33c449ee66
 # Input: direct.module
 # Rules: 3
 payload:
+  - "DOMAIN-REGEX,^.+-mihayo\\.akamaized\\.net$"
   - "DOMAIN-REGEX,^.+\\.awsdns-cn-[0-9][0-9]\\.(biz|com|net|top)$"
   - "DOMAIN-REGEX,^.+\\.awsdns-cn-[0-9][a-e0-9]\\.cn$"
-  - "DOMAIN-REGEX,^.+-mihayo\\.akamaized\\.net$"
