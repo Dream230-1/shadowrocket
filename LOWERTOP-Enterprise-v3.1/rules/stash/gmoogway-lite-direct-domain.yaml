@@ -1,7 +1,7 @@
-# Source: GMOogway/shadowrocket-rules@130c6bb19d3af22d9130d1ca019b02a12c4faf36
+# Source: GMOogway/shadowrocket-rules@0365ed0e2733c994efab14073b48f49ca82017a1
 # Input: delta:direct-domain
-# Excludes: Repcz/Tool@b0eb3f905603bac9cfe166667ab8a1b5d8a17049
-# Rules: 106754
+# Excludes: Repcz/Tool@c355599de34aff297f868389fe71083ebe9b6ab4
+# Rules: 106752
 payload:
   - "+.cn"
   - "+.yun"
@@ -81724,7 +81724,6 @@ payload:
   - "+.starduster.me"
   - "+.starhalo.mobi"
   - "+.staringos.com"
-  - "+.starrails.com"
   - "+.starryblu.com"
   - "+.starrydyn.com"
   - "+.starrymed.com"
@@ -105266,7 +105265,6 @@ payload:
   - "+.yunlangtuanjian.com"
   - "+.yuxiangwang0525.com"
   - "+.yvzfgigpiwmofux.com"
-  - "+.zenlesszonezero.com"
   - "+.zenner-metering.com"
   - "+.zenshine-pharma.com"
   - "+.zhaoyangxueyuan.com"
