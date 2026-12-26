@@ -1,6 +1,6 @@
-# Source: GMOogway/shadowrocket-rules@371110a5cff7c180ae09e9afab6b27af2f42dbc1
+# Source: GMOogway/shadowrocket-rules@c93a20932334b71560117f2435277e0088c7b318
 # Input: delta:direct-domain
-# Excludes: Repcz/Tool@d9c61bd23f2244b559b8da4a52b28f575afbc8c5
+# Excludes: Repcz/Tool@dba41d578f80ecf1287283817e0fbb7f6816893c
 # Rules: 106691
 payload:
   - "+.cn"
@@ -106691,6 +106691,6 @@ payload:
   - "+.neofussvr.sslcs.cdngc.net"
   - "+.mcc460.pub.3gppnetwork.org"
   - "+.cloud-neofussvr.sslcs.cdngc.net"
+  - "end-api.shallow.ink"
   - "end.shallow.ink"
   - "api.blipsandchitz.me"
-  - "end-api.shallow.ink"
