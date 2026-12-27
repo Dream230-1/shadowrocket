@@ -1,6 +1,6 @@
-# Source: GMOogway/shadowrocket-rules@c93a20932334b71560117f2435277e0088c7b318
+# Source: GMOogway/shadowrocket-rules@8edde573d6be1e140d3066555fd390f04b59985d
 # Input: delta:direct-domain
-# Excludes: Repcz/Tool@dba41d578f80ecf1287283817e0fbb7f6816893c
+# Excludes: Repcz/Tool@d403ab255a021361ad8da166bfab372043c3c9de
 # Rules: 106691
 payload:
   - "+.cn"
